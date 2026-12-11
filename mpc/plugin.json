@@ -1,0 +1,17 @@
+{
+  "name": "Akiba",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "ECak",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/akiba-arm32.so",
+  "file64": "VST/akiba-arm64.so",
+  "description": "Akiba: creative multi-FX rack. 8 slots x 26 effects, an 8x16 FX sequencer grid, an 8x8 modulation matrix, ANIMATE / RANDOMIZE / dice, XY pad and macro. Neon Tokyo interface.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}

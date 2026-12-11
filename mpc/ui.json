@@ -1,0 +1,582 @@
+{
+ "kit": {
+  "theme": "mpc-red",
+  "accent": "ffff2e97"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "LFO 1",
+   "controls": [
+    {
+     "param": "LFO 1 Shape",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "LFO 1 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "LFO 1 Rate",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "LFO 2",
+   "controls": [
+    {
+     "param": "LFO 2 Shape",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "LFO 2 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "LFO 2 Rate",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "GEN",
+   "controls": [
+    {
+     "param": "GEN Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "GEN Length",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "GEN Fill",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "GEN Smooth",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "GEN Seed",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "RANDOM",
+   "controls": [
+    {
+     "param": "RANDOM Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "RANDOM Smooth",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "ENV",
+   "controls": [
+    {
+     "param": "ENV Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "ENV Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "ENV Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "MASTER",
+   "controls": [
+    {
+     "param": "Preset",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Routing",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Master Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Glue",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Tone",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Limiter",
+     "widget": "switch"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pad X",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pad Y",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Macro",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Seq On",
+     "widget": "switch"
+    },
+    {
+     "param": "Seq Length",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Seq Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Swing",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 1",
+   "controls": [
+    {
+     "param": "S1 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S1 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 2",
+   "controls": [
+    {
+     "param": "S2 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S2 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 3",
+   "controls": [
+    {
+     "param": "S3 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S3 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 4",
+   "controls": [
+    {
+     "param": "S4 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S4 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S4 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S4 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S4 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S4 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S4 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S4 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S4 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 5",
+   "controls": [
+    {
+     "param": "S5 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S5 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S5 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S5 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S5 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S5 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S5 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S5 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S5 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 6",
+   "controls": [
+    {
+     "param": "S6 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S6 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S6 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S6 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S6 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S6 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S6 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S6 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S6 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 7",
+   "controls": [
+    {
+     "param": "S7 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S7 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S7 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S7 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S7 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S7 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S7 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S7 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S7 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "SLOT 8",
+   "controls": [
+    {
+     "param": "S8 FX",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S8 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S8 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S8 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S8 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S8 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S8 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S8 Gain",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S8 Target",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff080516",
+  "text": "fff5f0ff",
+  "muted": "ff9682be"
+ }
+}
